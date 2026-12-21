@@ -1,0 +1,570 @@
+story_id,original_description,paraphrase_1,paraphrase_2,paraphrase_3,storypoints,bert_f1_p1,bert_f1_p2,bert_f1_p3
+1,Remove makeStyles and replace it with sx props in webmap and screenmanager libs. (currently used in 2 stories),Replace the use of makeStyles with sx props in the webmap and screenmanager libraries. (currently utilized in 2 stories),Eliminate the reliance on makeStyles and substitute it with sx props in the webmap and screenmanager modules. (currently applied in 2 stories),Switch from makeStyles to sx props in the webmap and screenmanager components. (currently employed in 2 stories),2.0,0.9662,0.9574,0.9565
+10,See frontend https://gitlab.com/minds/front/-/issues/4477,Refer to the front-end issue at https://gitlab.com/minds/front/-/issues/4477.,Access the front-end challenge detailed at https://gitlab.com/minds/front/-/issues/4477.,Review the front-end issue documented at https://gitlab.com/minds/front/-/issues/4477.,2.0,0.964,0.9603,0.9601
+11,Check WmImage for using dispatchEvent,Verify if WmImage is utilizing dispatchEvent,Inspect WmImage to confirm it uses dispatchEvent,Validate whether WmImage is leveraging dispatchEvent,5.0,0.9393,0.9363,0.9346
+12,"### Summary
+
+Notifications title layout issue on small screens
+
+![image](/uploads/83da0578c45cfd8af4a1c3a97e222703/image.png)
+
+### Steps to reproduce
+
+- Open notifications screen on a device with a small screen
+
+### Possible fixes
+
+Set line numbers to 1 in the text component","### Summary
+
+Correct the formatting of notification titles on small screens.
+
+![image](/uploads/83da0578c45cfd8af4a1c3a97e222703/image.png)
+
+### Steps to reproduce
+
+- Test the notifications screen on a device with a small screen.
+
+### Possible fixes
+
+Ensure the text component shows only one line of text.","### Summary
+
+There is an issue with the layout of notification titles on small screens.
+
+![image](/uploads/83da0578c45cfd8af4a1c3a97e222703/image.png)
+
+### Steps to reproduce
+
+- Access the notifications screen using a device with a small screen size.
+
+### Possible fixes
+
+Adjust the line count to one within the text component.","### Summary
+
+The arrangement of notification titles needs correction on small screens.
+
+![image](/uploads/83da0578c45cfd8af4a1c3a97e222703/image.png)
+
+### Steps to reproduce
+
+- Navigate to the notifications screen on a device with limited screen real estate.
+
+### Possible fixes
+
+Configure the text component to display only one line of text.",2.0,0.9584,0.9579,0.9553
+13,"## Goal
+We would like to synchronize feature.yml in both the www repository and the buyer experience repository.
+
+**How?**
+
+_This is just a rough idea, I haven't looked into it much_
+
+Create a step in the www-gitlab-com pipeline that either uses gitlab-api GET, gitlab pages, or whatever else to host features.yml. Then in Buyer Experience write a script/another step in the build to curl the file down.","## Target
+Our objective is to maintain synchronization of feature.yml in both the www repository and the buyer experience repository.
+
+**Method?**
+
+_This concept is still in its initial phase, detailed examination has not been performed yet._
+
+Include a step in the www-gitlab-com pipeline that employs gitlab-api GET, gitlab pages, or other appropriate methods to manage features.yml. Furthermore, in Buyer Experience, devise a script or another phase in the build process to fetch the file through curl.","## Aim
+The goal is to ensure that feature.yml remains consistent across the www repository and the buyer experience repository.
+
+**Approach?**
+
+_This idea is currently at an initial stage, thorough investigation has not been done yet._
+
+Embed a procedure in the www-gitlab-com pipeline that utilizes gitlab-api GET, gitlab pages, or any other suitable means to handle features.yml. Additionally, in Buyer Experience, create a script or another phase in the build process to download the file using curl.","## Purpose
+The intent is to align feature.yml across the www repository and the buyer experience repository.
+
+**Execution Plan?**
+
+_This idea is still in its conceptual phase, detailed analysis has not been carried out yet._
+
+Incorporate a task in the www-gitlab-com pipeline that uses gitlab-api GET, gitlab pages, or any other relevant method to handle features.yml. In Buyer Experience, craft a script or another phase in the build process to obtain the file via curl.",6.0,0.9429,0.9404,0.9393
+14,"We've had instances of postgres secondaries missing from consul in https://gitlab.com/gitlab-com/infrastructure/issues/4415 and https://gitlab.com/gitlab-com/infrastructure/issues/4330.
+
+It would be useful to have prometheus check and alert on e.g. the member count for ""postgres"", so we can detect that situation automatically.
+
+There is a consul exporter available: https://github.com/prometheus/consul_exporter","In previous incidents, postgres secondaries were not registered in consul as documented in https://gitlab.com/gitlab-com/infrastructure/issues/4415 and https://gitlab.com/gitlab-com/infrastructure/issues/4330.
+
+It would be beneficial to configure prometheus to monitor and alert on the member count for ""postgres"" to ensure such issues are detected promptly.
+
+A consul exporter is available at https://github.com/prometheus/consul_exporter","Postgres secondaries have been found missing from consul in past cases reported in https://gitlab.com/gitlab-com/infrastructure/issues/4415 and https://gitlab.com/gitlab-com/infrastructure/issues/4330.
+
+Prometheus should be set up to check and alert on the member count for ""postgres"" to facilitate automatic detection of these issues.
+
+The consul exporter can be accessed at https://github.com/prometheus/consul_exporter","Past occurrences of postgres secondaries being unregistered in consul are detailed in https://gitlab.com/gitlab-com/infrastructure/issues/4415 and https://gitlab.com/gitlab-com/infrastructure/issues/4330.
+
+Implementing prometheus monitoring and alerting on the member count for ""postgres"" will help in automatically identifying these situations.
+
+The consul exporter is located at https://github.com/prometheus/consul_exporter",1.0,0.9684,0.9662,0.964
+15,"A VA SIGMET made in GeoWeb has to be converted into a SIGMET object in the fmi-avi-messageconverter data model.
+The necessary information for the Volcanic Ash SIGMET needs to be copied into the SIGMET object.
+This includes info like the volcano name and position etc.","A VA SIGMET created in GeoWeb needs to be converted into a SIGMET object in the fmi-avi-messageconverter data model.
+The essential information for the Volcanic Ash SIGMET needs to be moved to the SIGMET object.
+This includes the volcano's name and its geographic coordinates, among other key details.","For a VA SIGMET produced in GeoWeb, it has to be transformed into a SIGMET object within the fmi-avi-messageconverter data model.
+The necessary data for the Volcanic Ash SIGMET must be copied into the SIGMET object.
+This includes the volcano's name and position, as well as other relevant details.","In GeoWeb, a VA SIGMET should be converted to a SIGMET object in the fmi-avi-messageconverter data model.
+The necessary data for the Volcanic Ash SIGMET must be copied over to the SIGMET object.
+This involves copying the volcano's name and position, among other relevant details.",3.0,0.9775,0.9742,0.9713
+16,Add `infra-vault` (and other?) project(s) to the same configuration as our core projects under `environments/env-projects` in gitlab-com/gitlab-com-infrastructure> to make everything (more?) consistent,Add `infra-vault` (and other projects if needed) to the same configuration as our central projects under `environments/env-projects` in gitlab-com/gitlab-com-infrastructure to achieve more uniformity.,Integrate `infra-vault` (and possibly additional projects) into the same configuration area as our main projects under `environments/env-projects` in gitlab-com/gitlab-com-infrastructure to ensure consistency.,Place `infra-vault` (and any other relevant projects) in the same configuration location as our key projects under `environments/env-projects` in gitlab-com/gitlab-com-infrastructure for greater consistency.,1.0,0.9505,0.95,0.9479
+18,"This will help in tracing the activity of those users and check if they are active or not in order to reward the Pro channel
+
+- [x] Add a `pro_referrer` boolean to the metrics index
+- [x] ~~Add the referrer guid~~ (already present for `signup`)
+- [ ] Wherever we write to the metrics index and have a referrer, write the referrer guid and the boolean if they are a referrer","The goal is to track user activities to confirm their current status as active or inactive, enabling rewards for Pro channel members.
+
+- [x] Add a `pro_referrer` boolean to the metrics index
+- [x] ~~Add the referrer guid~~ (already present for `signup`)
+- [ ] For every update to the metrics index that includes a referrer, record the referrer guid and the boolean to indicate if the user is a referrer","The purpose of this requirement is to track user interactions and assess their activity level to provide rewards to Pro channel users.
+
+- [x] Append a `pro_referrer` boolean to the metrics index
+- [x] ~~Insert the referrer guid~~ (previously added for `signup`)
+- [ ] In all instances where the metrics index is updated and a referrer is present, include the referrer guid and the boolean to denote if the user is a referrer","This task focuses on monitoring user actions to ensure they are active and eligible for rewards within the Pro channel.
+
+- [x] Append a `pro_referrer` boolean to the metrics index
+- [x] ~~Include the referrer guid~~ (already added for `signup`)
+- [ ] When writing to the metrics index and a referrer is involved, log the referrer guid and the boolean to signify if the user is a referrer",3.0,0.9519,0.9478,0.9444
+19,Make SurfaceWind configurable,Ensure SurfaceWind can be configured,Allow users to configure SurfaceWind settings,Enable the configuration of SurfaceWind,2.0,0.9379,0.9331,0.9312
+20,"We want to [cleanup manually managed Grafana dashboards](https://gitlab.com/gitlab-com/runbooks/-/merge_requests/2345). As the [osquery dashboard](https://dashboards.gitlab.net/d/fjSLYzRWz/osquery) still is needed (for monitoring the uptycs deployment, which is about to be [rolled-out with a new version](https://gitlab.com/gitlab-com/gl-security/secops/detection/uptycs/-/issues/13) by security soon), we should add it to the runbooks/dashboards folder.","We need to [clean up manually managed Grafana dashboards](https://gitlab.com/gitlab-com/runbooks/-/merge_requests/2345). The [osquery dashboard](https://dashboards.gitlab.net/d/fjSLYzRWz/osquery) must remain in place for monitoring the upcoming uptycs deployment, which will be [deployed with a new version](https://gitlab.com/gitlab-com/gl-security/secops/detection/uptycs/-/issues/13) by security shortly, so it should be included in the runbooks/dashboards directory.","The task is to [remove manually managed Grafana dashboards](https://gitlab.com/gitlab-com/runbooks/-/merge_requests/2345). The [osquery dashboard](https://dashboards.gitlab.net/d/fjSLYzRWz/osquery) is essential for monitoring the uptycs deployment that will be [introduced with a new version](https://gitlab.com/gitlab-com/gl-security/secops/detection/uptycs/-/issues/13) by security in the near future, hence it needs to be added to the runbooks/dashboards folder.","We aim to [purge manually managed Grafana dashboards](https://gitlab.com/gitlab-com/runbooks/-/merge_requests/2345). The [osquery dashboard](https://dashboards.gitlab.net/d/fjSLYzRWz/osquery) is crucial for monitoring the uptycs deployment that will be [launched with a new version](https://gitlab.com/gitlab-com/gl-security/secops/detection/uptycs/-/issues/13) by security, so it should be added to the runbooks/dashboards directory.",3.0,0.9801,0.9773,0.9766
+21,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Are we looking at a bug? Make certain to follow the Bug template and detail your report thoroughly.,Do we have a bug on our hands? Use the Bug template and make your report as detailed as possible.,Is this issue a bug? Please adhere to the Bug template and ensure your report is detailed and comprehensive.,2.0,0.9442,0.944,0.9424
+25,"Sentry Issue: [MOBILE-6E](https://sentry.io/organizations/minds-inc/issues/1297245709/?referrer=gitlab_integration)
+
+```
+TypeError: JSON.stringify cannot serialize cyclic structures.
+    at src/common/services/sql/entities.storage.(entities.storage.js:27)
+    await this.db.executeSql('REPLACE INTO entities (urn, data, updated) values (?,?,?)', [entity.urn, JSON.stringify(entity), Math.floor( {snip}
+...
+(14 additional frame(s) were not displayed)
+```","Sentry Issue: [MOBILE-6E](https://sentry.io/organizations/minds-inc/issues/1297245709/?referrer=gitlab_integration)
+
+```javascript
+TypeError: JSON.stringify cannot serialize cyclic structures.
+at src/common/services/sql/entities.storage.(entities.storage.js:27)
+await this.db.executeSql('REPLACE INTO entities (urn, data, updated) values (?,?,?)', [entity.urn, JSON.stringify(entity), Math.floor({snip}
+...
+(14 additional frame(s) were not displayed)
+```","Sentry Issue: [MOBILE-6E](https://sentry.io/organizations/minds-inc/issues/1297245709/?referrer=gitlab_integration)
+
+```ts
+TypeError: JSON.stringify cannot serialize cyclic structures.
+at src/common/services/sql/entities.storage.(entities.storage.js:27)
+await this.db.executeSql('REPLACE INTO entities (urn, data, updated) values (?,?,?)', [entity.urn, JSON.stringify(entity), Math.floor({snip}
+...
+(14 additional frame(s) were not displayed)
+```","Sentry Issue: [MOBILE-6E](https://sentry.io/organizations/minds-inc/issues/1297245709/?referrer=gitlab_integration)
+
+```js
+TypeError: JSON.stringify cannot serialize cyclic structures.
+at src/common/services/sql/entities.storage.(entities.storage.js:27)
+await this.db.executeSql('REPLACE INTO entities (urn, data, updated) values (?,?,?)', [entity.urn, JSON.stringify(entity), Math.floor({snip}
+...
+(14 additional frame(s) were not displayed)
+```",4.0,0.9759,0.9759,0.9748
+28,"Simplify TimeSliderScaleSlider in order to make steps possible, this makes it easier for MUI5 upgrade.","Streamline the TimeSliderScaleSlider to enable step functionality, facilitating the MUI5 upgrade process.","Enhance the TimeSliderScaleSlider by adding step capabilities, which will simplify the MUI5 migration.","Improve the TimeSliderScaleSlider by incorporating step features, making the MUI5 upgrade smoother.",3.0,0.9413,0.9401,0.9401
+31,See requirements for this update in the completed design issue: https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/2175,The requirements for this update can be found in the completed design issue: https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/2175,The requirements for this update are detailed in the completed design issue here: https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/2175,Refer to the completed design issue for the requirements of this update: https://gitlab.com/gitlab-org/customers-gitlab-com/-/issues/2175,2.0,0.9815,0.9802,0.9799
+33,"The data team has a prometheus metrics endpoint ready to be scraped at https://airflow.gitlabdata.com/admin/metrics/
+Thanos needs to be configured to scrape this endpoint and store the metrics it gathers so the data team can start doing monitoring and alerting.",The data team has a Prometheus metrics endpoint ready for scraping at https://airflow.gitlabdata.com/admin/metrics/. Thanos needs to be configured to scrape this endpoint and store the gathered metrics to enable monitoring and alerting activities.,The data team has a Prometheus metrics endpoint at https://airflow.gitlabdata.com/admin/metrics/ that is prepared for scraping by Thanos. Thanos must be configured to scrape this endpoint and store the collected metrics for the data team to carry out monitoring and alerting.,A Prometheus metrics endpoint exists at https://airflow.gitlabdata.com/admin/metrics/ and is intended for scraping by Thanos. Thanos should be configured to scrape this endpoint and store the metrics for the data team to conduct monitoring and alerting.,1.0,0.9538,0.9494,0.9436
+34,"- [ ] In Light Mode, the ""Top Feed"" / ""Latest Feed"" labels and the feed toggle icon use the wrong colors
+- [ ] The tooltip highlighting the new feed toggle disappears quickly & automatically. It should persist until the user clicks the feed toggle.
+
+## Dev note
+
+Commit was reverted from master.","- [ ] Under Light Mode, the 'Top Feed' and 'Latest Feed' labels and the feed toggle icon have the wrong colors.
+- [ ] The tooltip that indicates the new feed toggle vanishes abruptly; it should remain present until the user clicks the feed toggle.
+
+## Dev note
+
+The matching commit was removed from master.","- [ ] In Light Mode, the 'Top Feed' / 'Latest Feed' labels and the feed toggle icon display incorrect colors.
+- [ ] The tooltip indicating the new feed toggle vanishes too soon; it should remain visible until the user interacts with the feed toggle.
+
+## Dev note
+
+The commit was rolled back from master.","- [ ] In Light Mode, the labels for 'Top Feed' and 'Latest Feed' and the feed toggle icon exhibit incorrect colors.
+- [ ] The tooltip that marks the new feed toggle fades away quickly; it should linger until the user presses the feed toggle.
+
+## Dev note
+
+The corresponding commit was discarded from the master.",3.0,0.9666,0.9658,0.9646
+40,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Should this be considered a bug? Please adhere to the Bug template provided and include comprehensive details in your report.,Does this require a fix? Use the Bug template and ensure your report is detailed and complete.,Is this a defect? Follow the Bug reporting guidelines and make sure your report is as detailed as possible.,2.0,0.9371,0.9365,0.9355
+45,"The SSL Version of the handshake is good information to track, especially as we look to continue to make improvements to our SSL handshake by removing weak and deprecated methods.
+
+### Things to Do
+- [x] Add `%sslv` in https://gitlab.com/gitlab-cookbooks/gitlab-haproxy templates after `%ft`
+- [x] Update FluentD config for added field in HA Proxy Logs
+- [x] Ensure Stack Driver ingestion without issue.","To ensure that we can improve our SSL handshake over time, it's necessary to keep track of the SSL version used during the handshake, especially by retiring weak and outdated methods.
+
+### Completed Activities
+- [x] Place `%sslv` in https://gitlab.com/gitlab-cookbooks/gitlab-haproxy templates right after `%ft`
+- [x] Update FluentD config to include the new field in HAProxy logs
+- [x] Validate that Stack Driver ingestion is functioning without issues.","The SSL version during the handshake should be tracked to support continuous improvement efforts by removing deprecated and insecure methods.
+
+### Accomplished Tasks
+- [x] Include `%sslv` in https://gitlab.com/gitlab-cookbooks/gitlab-haproxy templates right behind `%ft`
+- [x] Amend FluentD config to account for the newly added field in HAProxy logs
+- [x] Ensure that Stack Driver ingestion is working properly.","Tracking the SSL version during the handshake is crucial for ongoing enhancements, particularly in eliminating outdated and insecure methods.
+
+### Actions Required
+- [x] Incorporate `%sslv` into https://gitlab.com/gitlab-cookbooks/gitlab-haproxy templates following `%ft`
+- [x] Modify FluentD configuration to include the newly added field in HAProxy logs
+- [x] Verify that Stack Driver ingestion operates smoothly without issues.",5.0,0.9575,0.9557,0.9538
+46,"### Problem
+
+Currently our Subscription#previous method is overriding IronBank::Subscription#previous method.
+
+* `Subscription#previous`: find the latest older version with an earlier term start date
+* `IronBank::Subscription#previous`: find the version before current version
+
+This semantic differences can cause confusion, and can be a source of future bugs.
+
+### Proposal
+
+We should rename the former with a more comprehensive name.
+
+### Result
+
+No behavior change as this is a refactoring","### Problem
+
+Our current implementation has `Subscription#previous` method overriding `IronBank::Subscription#previous` method.
+
+* `Subscription#previous`: locate the most recent previous version with an earlier term start date
+* `IronBank::Subscription#previous`: determine the preceding version from the current one
+
+These differing semantics may lead to confusion and potential bugs in the future.
+
+### Proposal
+
+It is recommended to rename the former method for clarity.
+
+### Result
+
+There will be no behavioral changes since this is a refactoring exercise.","### Observation
+
+At present, `Subscription#previous` method is overriding `IronBank::Subscription#previous` method.
+
+* `Subscription#previous`: find the most recent previous version with an earlier term start date
+* `IronBank::Subscription#previous`: determine the preceding version from the current one
+
+These semantic differences may cause confusion and bugs.
+
+### Proposal
+
+Renaming the former method would be advisable for clarity.
+
+### Conclusion
+
+No functional changes as this is a refactoring.","### Concern
+
+The current `Subscription#previous` method is overwriting `IronBank::Subscription#previous` method.
+
+* `Subscription#previous`: discover the latest previous version with an earlier term start date
+* `IronBank::Subscription#previous`: find the preceding version from the current one
+
+These semantic distinctions could lead to confusion and bugs.
+
+### Suggestion
+
+Renaming the former method would improve clarity.
+
+### Result
+
+No functional changes as this is a refactoring process.",2.0,0.9583,0.9579,0.9564
+48,"For the demo (see http://localhost:5200/?path=/story/components-workspace-workspacedemo--workspace-top-bar-dark), it would be nice to show only functionality that is currently working. We can disable/hide stuff that needs work:
+- disable filter
+- disable options in list
+- all individual storybook examples should still work","For the upcoming demo (access http://localhost:5200/?path=/story/components-workspace-workspacedemo--workspace-top-bar-dark), it would be beneficial to demonstrate only the functionalities that are currently in good working order. Disable or hide any features that are still under development:
+- disable the filter
+- hide the options in the list
+- ensure that all individual Storybook examples continue to function correctly","At the demo (visit http://localhost:5200/?path=/story/components-workspace-workspacedemo--workspace-top-bar-dark), we aim to display solely the functionalities that are fully functional at present. Features that need additional work should be disabled or concealed:
+- disable the filter feature
+- hide the options in the list
+- make sure all individual Storybook examples remain operational","During the demo (refer to http://localhost:5200/?path=/story/components-workspace-workspacedemo--workspace-top-bar-dark), we should showcase only the features that are currently operational. Any elements that require further development should be disabled or hidden:
+- disable the filter option
+- hide the options within the list
+- ensure all individual Storybook examples continue to function properly",2.0,0.9563,0.9541,0.9539
+51,"## **Note: This is a back-end task**
+
+- [ ] Implement new Cassandra schema for storing push notifications ids per devices
+- [ ] Subscribe to browser push notifications 
+- [ ] Frontend abstracted module to allow to subscribe to push notifications
+- [ ] Frontend notification settings to control what notifications are received
+- [ ] Spec tests
+- [ ] Implementation documentation","## **Note: This is a back-end task**
+
+- [ ] Design and implement a new Cassandra schema for storing push notification IDs per device.
+- [ ] Register for browser push notifications.
+- [ ] Develop a frontend abstraction layer for subscribing to push notifications.
+- [ ] Create frontend settings for controlling notification reception.
+- [ ] Write specification tests.
+- [ ] Provide implementation documentation.","## **Note: This is a back-end task**
+
+- [ ] Develop a new Cassandra schema for storing push notification IDs related to devices.
+- [ ] Subscribe to browser push notifications.
+- [ ] Create a frontend module that abstracts the subscription process for push notifications.
+- [ ] Implement frontend settings to manage notification preferences.
+- [ ] Execute specification tests.
+- [ ] Produce implementation documentation.","## **Note: This is a back-end task**
+
+- [ ] Design and implement a new Cassandra schema for storing push notification IDs for each device.
+- [ ] Subscribe to browser push notifications.
+- [ ] Develop a frontend module to abstract the subscription process for push notifications.
+- [ ] Create frontend settings to control notification reception.
+- [ ] Conduct specification testing.
+- [ ] Provide implementation documentation.",5.0,0.9382,0.9373,0.937
+56,"As discussed in today's Engineering Productivity call, we should perform the 1:1 team -> stage/group inference for closed issues and merge requests as well, for historical data consistency.","Based on today's Engineering Productivity call, we should execute the 1:1 team -> stage/group inference for closed issues and merge requests to guarantee historical data consistency.","Per the decision made during today's Engineering Productivity call, we need to apply the 1:1 team -> stage/group inference for closed issues and merge requests to preserve historical data consistency.","Following today's Engineering Productivity call, we should integrate the 1:1 team -> stage/group inference for closed issues and merge requests to uphold historical data accuracy.",4.0,0.9706,0.9674,0.9652
+59,"- go to knmi-geoweb
+- add a layer with elevation, for example Harmonie Temperature PL
+- open the dimension select
+- try to drag it by clicking the header
+
+expected: dragging only moves the dimension select
+
+actual: dragging moves the entire map window, see video
+
+
+![DimensionDragging](/uploads/dedfc6a0b3b420b86c7a8adedabb0272/DimensionDragging.gif)","- log into knmi-geoweb
+- insert an elevation layer, for instance Harmonie Temperature PL
+- bring up the dimension selection tool
+- test dragging the header
+
+expected: only the dimension selection should move
+
+actual: the entire map shifts, see the video demonstration
+
+
+![DimensionDragging](/uploads/dedfc6a0b3b420b86c7a8adedabb0272/DimensionDragging.gif)","- visit knmi-geoweb
+- incorporate an elevation layer like Harmonie Temperature PL
+- activate the dimension selection option
+- test dragging the header
+
+expected: only the dimension selection moves
+
+actual: the whole map moves, check the linked video
+
+
+![DimensionDragging](/uploads/dedfc6a0b3b420b86c7a8adedabb0272/DimensionDragging.gif)","- access knmi-geoweb
+- integrate an elevation layer, e.g., Harmonie Temperature PL
+- open the dimension selection interface
+- test dragging the header
+
+expected: the dimension selection should move
+
+actual: the entire map shifts, see the provided video
+
+
+![DimensionDragging](/uploads/dedfc6a0b3b420b86c7a8adedabb0272/DimensionDragging.gif)",5.0,0.9587,0.9574,0.9551
+60,To properly identify when an image is a gif in the mobile app,To effectively determine whether an image is a gif in the mobile application,To precisely identify whether an image is a gif within the mobile app,To accurately detect if an image is a gif within the mobile application,1.0,0.9791,0.9753,0.9751
+61,"Related: https://gitlab.com/gitlab-com/infrastructure/issues/4772
+
+Migrate all projects to hashed storage.","Check this: https://gitlab.com/gitlab-com/infrastructure/issues/4772
+
+Convert all projects to hashed storage solutions.","See also: https://gitlab.com/gitlab-com/infrastructure/issues/4772
+
+Transfer all projects to hashed storage systems.","Link to: https://gitlab.com/gitlab-com/infrastructure/issues/4772
+
+Move all projects into hashed storage environments.",5.0,0.9733,0.9732,0.9719
+64,"As there is no release yet for the wal-g version that we are using, we need a chef recipe to install a custom binary: https://gitlab.com/gitlab-com/gl-infra/infrastructure/-/issues/11619","Since the release for the wal-g version we are utilizing has not been made available, we require a chef recipe to install a custom binary: https://gitlab.com/gitlab-com/gl-infra/infrastructure/-/issues/11619","Because a release for the wal-g version we are working with has not been released yet, we need a chef recipe to install a particular binary: https://gitlab.com/gitlab-com/gl-infra/infrastructure/-/issues/11619","Considering that the wal-g version we are using does not have an available release, we require a chef recipe to install a designated binary: https://gitlab.com/gitlab-com/gl-infra/infrastructure/-/issues/11619",3.0,0.9821,0.9812,0.9804
+68,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Should we classify this as a bug? Please utilize the Bug template provided and ensure your report is thorough and detailed.,Is this indeed a bug? Follow the Bug template and make sure your report is detailed and covers all relevant information.,Are we dealing with a bug? Use the Bug template and make certain that your report is detailed and includes all pertinent information.,10.0,0.9386,0.9362,0.9345
+73,"- Slide comparing several libraries
+- Specs should be clear
+- Share experience with Spaceweather library (Recharts, React Timeseries)","- A slide for comparing multiple libraries
+- Specifications must be clearly defined
+- Include experience sharing on the Spaceweather library (Recharts, React Timeseries)","- A diagram showing comparisons among libraries
+- The specifications should be straightforward
+- Include a presentation on the Spaceweather library (Recharts, React Timeseries)","- A comparative view of several libraries
+- Specifications have to be clearly articulated
+- Provide a review on the Spaceweather library (Recharts, React Timeseries)",3.0,0.9545,0.9514,0.9506
+74,"Add to opengeoweb readme:
+- Nx generated dependency graph
+- which libs are published to npm
+
+Add on Confluence:
+- which tools do we use
+- where does the FE link to the BE
+
+Added here: http://confluence.knmi.nl/display/GW/Frontend+HLD
+
+and linked from SMP","Add to the opengeoweb README:
+- The Nx-generated dependency graph
+- The libraries published to npm
+
+Describe on Confluence:
+- The tools we use
+- The communication between frontend and backend
+
+Located at: http://confluence.knmi.nl/display/GW/Frontend+HLD
+
+Linked from SMP","Include in the opengeoweb README:
+- The Nx-generated dependency graph
+- The libraries published to npm
+
+Document on Confluence:
+- The tools we utilize
+- The connection between the frontend and backend
+
+Referenced at: http://confluence.knmi.nl/display/GW/Frontend+HLD
+
+Linked from SMP","Embed in the opengeoweb README:
+- The Nx-generated dependency graph
+- The libraries published via npm
+
+Outline on Confluence:
+- The tools used
+- The interface between the frontend and backend
+
+Found here: http://confluence.knmi.nl/display/GW/Frontend+HLD
+
+Linked from SMP",3.0,0.9396,0.9333,0.9306
+75,Per https://gitlab.com/gitlab-com/access-requests/issues/18,The requirement detailed in https://gitlab.com/gitlab-com/access-requests/issues/18,As per the issue described at https://gitlab.com/gitlab-com/access-requests/issues/18,According to the request outlined in https://gitlab.com/gitlab-com/access-requests/issues/18,1.0,0.9686,0.9668,0.9666
+78,"## Post thumb overlay issue
+
+Only the first row of blog posts is showing and overlay on top of the thumbs.
+
+<details><summary>Click to expand</summary>
+![image](/uploads/aa3f232384950544b7e460da003f9e12/image.png)
+</details>","## Overlay Issue on Blog Post Thumbnails
+
+The thumbnails for the initial row of blog posts are incorrectly showing an overlay.
+
+<details><summary>Click to expand</summary>
+![image](/uploads/aa3f232384950544b7e460da003f9e12/image.png)
+</details>","## Problem with Blog Post Thumbnails Overlay
+
+The thumbnails for only the first row of blog posts are displaying an overlay effect.
+
+<details><summary>Click to expand</summary>
+![image](/uploads/aa3f232384950544b7e460da003f9e12/image.png)
+</details>","## Incorrect Overlay on Blog Post Thumbnails
+
+Only the thumbnails for the first set of blog posts are displaying an overlay.
+
+<details><summary>Click to expand</summary>
+![image](/uploads/aa3f232384950544b7e460da003f9e12/image.png)
+</details>",3.0,0.9673,0.9662,0.9659
+80,"Now that we can pre-fill variables in manual jobs (https://docs.gitlab.com/ee/ci/yaml/README.html#prefill-variables-in-manual-pipelines), we should use it in this project.","Given that we can pre-fill variables in manual jobs (https://docs.gitlab.com/ee/ci/yaml/README.html#prefill-variables-in-manual-pipelines), we should incorporate this into our project.","With the capability to pre-fill variables in manual jobs now available (https://docs.gitlab.com/ee/ci/yaml/README.html#prefill-variables-in-manual-pipelines), we should implement this feature in our project.","As pre-filled variables in manual jobs are now supported (https://docs.gitlab.com/ee/ci/yaml/README.html#prefill-variables-in-manual-pipelines), we should apply this in our project.",2.0,0.9892,0.9814,0.9807
+81,"https://meltano.com/docs/community.html#office-hours
+
+:point_up: This should also reference our slack link for #office-hours: https://meltano.slack.com/archives/C01QS0RV78D","https://meltano.com/docs/community.html#office-hours
+
+:point_up: This should also include a link to our Slack channel for office hours: https://meltano.slack.com/archives/C01QS0RV78D","https://meltano.com/docs/community.html#office-hours
+
+:point_up: Additionally, this should mention the Slack link for joining office hours: https://meltano.slack.com/archives/C01QS0RV78D","https://meltano.com/docs/community.html#office-hours
+
+:point_up: Make sure to link to the Slack channel dedicated to office hours: https://meltano.slack.com/archives/C01QS0RV78D",1.0,0.9752,0.9739,0.9676
+83,"In the backend, in WorkspaceActor, we should prefer throwing exception instead of returning status to be sure things are rolled back in case it is needed!","In the backend design of WorkspaceActor, we should adhere to throwing exceptions rather than returning status to ensure that rollbacks happen when needed!","Within the backend implementation of WorkspaceActor, we need to prioritize throwing exceptions instead of returning status to ensure that rollbacks take place as needed!","In the backend, within WorkspaceActor, we must opt for throwing exceptions over returning statuses to ensure that rollbacks occur when necessary!",1.0,0.9402,0.9376,0.9372
+84,"[Original report](https://bugs.launchpad.net/bugs/1781249) created by **Hildo Guillardi Júnior (hildogjr)**
+```
+On print windows of the Pcbnew would be nice have a context menu when I
+click in the layers list with the options: select all, unselect all and
+toggle.
+This single feature will improve the user experience of this dialog /
+window.
+```
+Original tags: feature.request","[Original report](https://bugs.launchpad.net/bugs/1781249) created by **Hildo Guillardi Júnior (hildogjr)**
+```
+When clicking on the layers list in the print windows of Pcbnew, it would be beneficial to have a context menu offering the options: select all, unselect all, and toggle.
+Implementing this feature alone will enhance the user experience of this dialog/window.
+```
+Original tags: feature.request","[Original report](https://bugs.launchpad.net/bugs/1781249) created by **Hildo Guillardi Júnior (hildogjr)**
+```
+To enhance the user experience of the print windows in Pcbnew, it would be helpful to have a context menu appear in the layers list when clicked, with the options: select all, unselect all, and toggle.
+This feature alone is expected to improve the user experience of this dialog/window.
+```
+Original tags: feature.request","[Original report](https://bugs.launchpad.net/bugs/1781249) created by **Hildo Guillardi Júnior (hildogjr)**
+```
+For the layers list in the print windows of Pcbnew, it would be useful to introduce a context menu that appears upon clicking, offering the options: select all, unselect all, and toggle.
+This feature is designed to elevate the user experience of this dialog/window.
+```
+Original tags: feature.request",6.0,0.9593,0.9576,0.9574
+85,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Is this indeed a bug? Use the Bug template and include as much detail as possible in your report.,Is there a bug here? It's important to follow the Bug template and provide a detailed account in your report.,Should we classify this as a bug? Please utilize the Bug template provided and ensure your report is as comprehensive as possible.,2.0,0.9587,0.943,0.9404
+88,"The stackable modal should close when you navigate away
+
+e.g. when you click 'top-up wallet' on the 'upgrade to plus' modal","When navigating away, the stackable modal must close.
+
+For instance, clicking 'top-up wallet' within the 'upgrade to plus' modal will trigger its closure.","The stackable modal should terminate when the user moves away from it.
+
+For example, clicking 'top-up wallet' within the 'upgrade to plus' modal will lead to its closure.","The stackable modal is designed to close upon navigation away.
+
+Example: Clicking 'top-up wallet' inside the 'upgrade to plus' modal will result in the modal closing.",1.0,0.9413,0.9376,0.9334
+90,Add Import/Export and mime deserialization,Include functionality for file import/export along with mime deserialization.,Integrate the feature set for file import/export operations and mime content deserialization.,"Implement support for importing and exporting files, including mime type deserialization.",10.0,0.9439,0.9353,0.9329
+91,"Similar to `prometheus.*.gitlab.net`, we need an oauth proxy to give us access to the thanos query front-end on `dashboards-01-inf-ops.c.gitlab-ops.internal:10902`.",An OAuth proxy similar to `prometheus.*.gitlab.net` is required to grant access to the Thanos query front-end located at `dashboards-01-inf-ops.c.gitlab-ops.internal:10902`.,We require an OAuth proxy analogous to `prometheus.*.gitlab.net` for accessing the Thanos query front-end at `dashboards-01-inf-ops.c.gitlab-ops.internal:10902`.,"An OAuth proxy, akin to `prometheus.*.gitlab.net`, needs to be established to enable access to the Thanos query front-end hosted at `dashboards-01-inf-ops.c.gitlab-ops.internal:10902`.",3.0,0.9714,0.9695,0.9692
+92,Move PresetDialog component to presets lib,Transfer the PresetDialog component to the presets library,Relocate the PresetDialog component into the presets module,Transpose the PresetDialog component to the presets repository,2.0,0.9622,0.943,0.9414
+97,"Handle automatic closing of layer info dialog:
+ 
+* If you close the Layer Select window, also the layer info dialog should close.
+* When the user has opened the info dialog for layer X, and then the user does a new search or filter and layer X is now no longer in the list, the info dialog should get closed automatically since the info is no longer relevant
+
+Add tests","Ensure the automatic closure of the layer info dialog:
+- Upon closing the Layer Select window, the associated layer info dialog must also close.
+- If the user opens the info dialog for layer X, and subsequently performs a new search or filter that removes layer X from the list, the info dialog should automatically close as the information is no longer pertinent.
+- Include test cases.","Automate the closing of the layer info dialog:
+- The layer info dialog must close when the Layer Select window is closed.
+- When the user opens the info dialog for layer X and then conducts a new search or filter that removes layer X from the list, the info dialog should close automatically as the information is no longer applicable.
+- Include test cases.","Close the layer info dialog automatically in specific situations:
+- The layer info dialog should close when the Layer Select window is closed.
+- When the user opens the info dialog for layer X and then performs a new search or filter that excludes layer X from the list, the info dialog should close automatically as the information is no longer relevant.
+- Add test cases.",2.0,0.9458,0.9408,0.9385
+101,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Is this indeed a bug? Please adhere to the Bug template provided and ensure your report is as comprehensive as possible.,Does this qualify as a bug? It's crucial to utilize the Bug template and include all necessary details in your report.,Is there a bug here? Use the specified Bug template and provide a detailed account of the issue in your report.,2.0,0.947,0.9364,0.935
+104,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Is this a defect? Follow the Bug template and make sure your report is as detailed as possible.,Is this a problem? Make sure to apply the Bug template and provide a detailed account of the issue in your report.,Does this qualify as a bug? Use the Bug template and ensure your report is detailed and comprehensive.,5.0,0.959,0.9447,0.9393
+105,"CD is broken and it seems to be related to the generation of apidocs folder.
+
+It hasn't been deployed for at least a month and we should fix that ASAP...","The CD process is not working and there's a suspicion it might be due to issues with generating the apidocs folder.
+
+We haven't deployed anything in over a month and this needs to be addressed as soon as possible...","It looks like the CD functionality is down and there’s a potential connection to the apidocs folder generation.
+
+There hasn’t been a deployment in over a month and we need to fix this quickly...","There appears to be a problem with the CD system, which may be linked to the creation of the apidocs folder.
+
+No deployment has occurred in at least a month and we need to resolve this urgently...",3.0,0.9427,0.9416,0.9414
+107,"### Proposal 
+
+Apply ~documentation to open  ~""Community contribution"" MRs that have changes to `docs/`. 
+
+As @godfat suggested, this might be easier than trying to react with Triage-Serverless. 
+
+From https://gitlab.com/gitlab-org/technical-writing/issues/39#note_240604168 to help facilitate ~""Community contribution"" doc improvements.","### Proposal 
+
+Apply documentation to open 'Community contribution' MRs that involve edits to `docs/`. 
+
+As per @godfat's advice, this solution could be less complex than using Triage-Serverless. 
+
+Consult https://gitlab.com/gitlab-org/technical-writing/issues/39#note_240604168 to support 'Community contribution' document enhancements.","### Proposal 
+
+Document open 'Community contribution' MRs that have alterations to `docs/`. 
+
+According to @godfat's input, this strategy might be simpler than implementing Triage-Serverless. 
+
+Use https://gitlab.com/gitlab-org/technical-writing/issues/39#note_240604168 to aid in 'Community contribution' document improvements.","### Proposal 
+
+Implement documentation updates for open 'Community contribution' MRs that include modifications to `docs/`. 
+
+Following @godfat's suggestion, this approach could be simpler compared to using Triage-Serverless. 
+
+Refer to https://gitlab.com/gitlab-org/technical-writing/issues/39#note_240604168 to assist in promoting 'Community contribution' document enhancements.",3.0,0.9589,0.9587,0.9577
+108,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Is this a defect? Make sure to utilize the Bug template and provide a detailed account of the issue in your report.,Is this a bug? Please ensure you use the Bug template provided and include comprehensive details in your report.,Is there an issue? Ensure that you follow the Bug template and provide a thorough description of the problem in your report.,3.0,0.948,0.9458,0.9362
+109,"* Think of a suitable retention time for backups of deleted tables
+* Reduce number of backups of deleted tables related to dev-branches on AWS
+* Make sure that recovery of data in PRD/ACC/TST is still possible
+
+It would be nice to clean up these backups and investigate whether (a) a retention time of these backups exists and can be shortened, or (b) a retention time can be set up. Since data in the dev-branches usually does not have to be recovered, it seems unnecessary to keep these backups around indefinitely.
+
+Could be done via cloudformation settings?","* Evaluate an adequate period for storing deleted table backups
+* Reduce the number of backups for deleted tables related to dev-branches on AWS
+* Guarantee that data recovery in PRD/ACC/TST is still possible
+
+It would be useful to organize these backups and check if (a) a retention period for these backups already exists and can be shortened, or (b) a retention period can be established. Considering that data in dev-branches typically doesn’t need recovery, it seems redundant to retain these backups indefinitely.
+
+This might be implemented through cloudformation settings.","* Identify a suitable timeframe for retaining deleted table backups
+* Minimize the number of backups for deleted tables connected to dev-branches on AWS
+* Confirm that data recovery in PRD/ACC/TST is still viable
+
+Would be helpful to organize these backups and examine if (a) a retention timeframe for these backups already exists and can be reduced, or (b) a retention timeframe can be set. Since data in dev-branches usually doesn’t require recovery, it seems unnecessary to keep these backups indefinitely.
+
+This could likely be handled via cloudformation settings.","* Determine an appropriate retention period for backups of deleted tables
+* Decrease the frequency of backups for deleted tables associated with dev-branches on AWS
+* Ensure that data recovery in PRD/ACC/TST remains feasible
+
+Would be beneficial to tidy up these backups and explore if (a) a retention period for these backups already exists and could be reduced, or (b) a retention period could be established. Given that data in dev-branches typically doesn't require recovery, it appears redundant to retain these backups indefinitely.
+
+This could potentially be managed through cloudformation configurations.",3.0,0.9645,0.9631,0.9627
+110,"Add demo of stacked and inline checkboxes here https://design.gitlab.com/components/toggles
+Add `Vue Component` tab",Insert a demonstration of both stacked and inline checkboxes from here https://design.gitlab.com/components/toggles and include a `Vue Component` tab.,Include an example of stacked and inline checkboxes at this link https://design.gitlab.com/components/toggles and add a `Vue Component` tab.,Place a representation of stacked and inline checkboxes at https://design.gitlab.com/components/toggles and add a `Vue Component` tab.,1.0,0.9594,0.9591,0.9581
+111,Is this a bug? Make sure to use the Bug template above and be as detailed in your report as possible.,Is this issue a bug? Use the Bug template and make sure your report is as detailed as possible.,Do we need to report a defect? Please follow the Bug template and ensure your report is detailed and precise.,Should we classify this as a bug? Ensure you utilize the Bug template provided and include comprehensive details in your report.,2.0,0.9628,0.9316,0.9301
